@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Secure S3 Encryptor</title><link rel="stylesheet" href="styles.css"></head>
+<body><header><div class="product"><strong class="s3mark">s3</strong><b>Secure S3 Encryptor</b></div><span class="region" id="header-region">Region unset</span></header>
+<section class="mast"><div class="wrap"><div class="crumb"><button type="button" id="home-link">Amazon S3</button><span>›</span><span>Bucket configuration</span></div><h1 id="bucket-title">Bucket configuration</h1><nav role="tablist" aria-label="Bucket settings"><button type="button" id="tab-overview" role="tab" aria-selected="false" tabindex="-1" aria-controls="workspace">Overview</button><button type="button" id="tab-properties" role="tab" aria-selected="true" tabindex="0" aria-controls="workspace">Properties</button><button type="button" id="tab-permissions" role="tab" aria-selected="false" tabindex="-1" aria-controls="workspace">Permissions</button><button type="button" id="tab-verification" role="tab" aria-selected="false" tabindex="-1" aria-controls="workspace">Verification</button><button type="button" id="tab-uploads" role="tab" aria-selected="false" tabindex="-1" aria-controls="workspace">Uploads</button></nav></div></section>
+<main class="wrap" id="workspace" role="tabpanel" aria-labelledby="tab-properties"><section class="cards" aria-label="Bucket properties"><article class="property" id="card-connection"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 10h12v11H6z M9 10V7a3 3 0 016 0v3"/></svg><h2>AWS connection</h2><p>Validate the AWS credentials and region used for bucket operations.</p><button type="button" data-open="connection" aria-label="Connect">Connect</button><div class="status"><i></i><span id="status-connection">Disconnected</span></div></article><article class="property" id="card-bucket"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5q8-4 16 0l-2 14q-6 4-12 0z M5 6q7 4 14 0"/></svg><h2>Target bucket</h2><p>Select an S3 bucket and the IAM user who needs access.</p><button type="button" data-open="bucket" aria-label="Choose bucket">Choose bucket</button><div class="status"><i></i><span id="status-bucket">No bucket selected</span></div></article><article class="property" id="card-policy"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l9 4v5q0 7-9 11-9-4-9-11V6z M8 12l3 3 6-7"/></svg><h2>Bucket policy</h2><p>Inspect the bucket policy and public access block settings.</p><button type="button" data-open="policy" aria-label="View permissions">View permissions</button><div class="status"><i></i><span id="status-policy">Unverified</span></div></article><article class="property" id="card-upload"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18h18v4H3z M12 16V3 M6 9l6-6 6 6"/></svg><h2>Encrypted uploads</h2><p>Upload a file and read back its server-side encryption metadata.</p><button type="button" data-open="upload" aria-label="Upload a file">Upload a file</button><div class="status"><i></i><span id="status-upload">No upload yet</span></div></article><article class="property" id="card-encryption"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6l9-4 9 4-9 4z M3 10l9 4 9-4 M3 15l9 4 9-4"/></svg><h2>Default encryption</h2><p>Automatically encrypt objects stored in Amazon S3 with a KMS key.</p><button type="button" data-open="encryption" aria-label="Configure encryption">Configure encryption</button><div class="status"><i></i><span id="status-encryption">Unverified</span></div></article></section>
+<section id="overview" hidden><h2>Bucket overview</h2><dl><dt>Target bucket</dt><dd id="overview-bucket"></dd><dt>AWS region</dt><dd id="overview-region"></dd><dt>Default encryption</dt><dd id="overview-encryption"></dd></dl><button type="button" data-open="bucket" class="btn ghost">Edit target</button></section>
+<section id="verification" hidden><h2>Configuration checks</h2><p>Check default encryption, bucket policy and public access settings against the selected bucket.</p><button type="button" id="btnVerify" class="btn primary">Verify configuration</button></section><section id="results" class="card hidden">
+      <h2>Result</h2>
+      <div id="resultMsg" class="result-msg"></div>
+      <ul id="stepList" class="steps"></ul>
+      <div id="keyOut" class="keyout"></div>
+    </section>
+
+    </main>
+<footer><span>Secure S3 Encryptor</span><span>Amazon S3 &nbsp; / &nbsp; AWS KMS</span></footer>
+<dialog id="settings" aria-labelledby="dialog-title"><div class="dialog-head"><h2 id="dialog-title">Configuration</h2><button type="button" id="close" aria-label="Close dialog">×</button></div>
+<form id="mainForm" novalidate><section data-pane="connection"><p class="muted">Credentials are used by the application to make your AWS requests. Use a least-privilege identity.</p><div class="grid">
+        <label>AWS Access Key ID
+          <input type="text" id="accessKeyId" autocomplete="off" placeholder="AKIA..." />
+          <span class="err" data-for="accessKeyId"></span>
+        </label>
+        <label>AWS Secret Access Key
+          <input type="password" id="secretAccessKey" autocomplete="off" placeholder="••••••••••••" />
+          <span class="err" data-for="secretAccessKey"></span>
+        </label>
+        <label>Default Region
+          <input type="text" id="region" list="regions" placeholder="ap-south-1" />
+          <datalist id="regions">
+            <option value="ap-south-1"><option value="us-east-1"><option value="us-west-2">
+            <option value="eu-west-1"><option value="eu-central-1"><option value="ap-southeast-1">
+          </datalist>
+          <span class="err" data-for="region"></span>
+        </label>
+      </div>
+      <button type="button" id="btnValidate" class="btn ghost">Validate connection</button>
+      <span id="identity" class="identity"></span></section>
+<section data-pane="bucket"><div class="grid">
+        <label>IAM User identifier
+          <input type="text" id="iamUser" autocomplete="off" placeholder="secure-s3-app-user" />
+          <span class="err" data-for="iamUser"></span>
+        </label>
+        <label>Target S3 Bucket Name
+          <input type="text" id="bucketName" autocomplete="off" placeholder="my-existing-bucket" />
+          <span class="err" data-for="bucketName"></span>
+        </label>
+        <label>Existing KMS Key ARN <span class="opt">(optional - reuse on re-runs)</span>
+          <input type="text" id="existingKeyArn" autocomplete="off" placeholder="leave blank to create a new key" />
+        </label>
+      </div>
+      <label class="check">
+        <input type="checkbox" id="createUserIfMissing" /> Create the IAM user if it does not exist
+      </label><button type="button" id="save-target" class="btn primary">Use this target</button></section>
+<section data-pane="policy"><p>Verify the bucket policy and public access block settings for your target bucket.</p><button type="button" id="view-checks" class="btn primary">Open verification</button></section>
+<section data-pane="encryption"><p>Apply the encryption architecture to <strong id="apply-target">your target bucket</strong>. This updates AWS configuration and can create a KMS key.</p><div class="actions"><button type="button" data-open="bucket" class="btn ghost">Edit target and key</button><button type="submit" id="btnApply" class="btn primary">Apply encryption architecture</button></div></section>
+<section data-pane="upload"><p class="muted">Pick a file on this machine. It is uploaded to the target bucket
+        forced to SSE-KMS, then the stored object's metadata is read back to prove it is
+        encrypted at rest.</p>
+      <div class="grid">
+        <label>File to upload
+          <input type="file" id="fileInput" />
+        </label>
+      </div>
+      <button type="button" id="btnUpload" class="btn primary">Encrypt &amp; upload</button>
+      <div id="uploadOut" class="keyout"></div>
+    </section></form></dialog>
+<div id="toast" role="status" class="toast hidden"></div><script src="app.js"></script></body></html>

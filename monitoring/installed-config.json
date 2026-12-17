@@ -1,0 +1,4 @@
+# Exported configuration. Credential fields were redacted.
+region: ap-south-1
+group: /aws/lambda/secure-encryption-deploy
+stream: harbor-release

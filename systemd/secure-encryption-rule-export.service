@@ -1,0 +1,13 @@
+[Unit]
+Description=Send completed S3 Encryptor rule observations to the existing CloudWatch stream
+After=network-online.target
+[Service]
+Type=oneshot
+ExecStart=/opt/harbor-push-trigger/aws-venv/bin/python /usr/local/lib/secure-encryption-rule-export/rule_export.py
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+UMask=0077
+ReadWritePaths=/var/lib/secure-encryption-rule-export /var/log/aws-pipeline
+TimeoutStartSec=120

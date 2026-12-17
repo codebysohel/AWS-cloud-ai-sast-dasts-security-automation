@@ -1,0 +1,41 @@
+{
+  "source": [
+    "aws.iam"
+  ],
+  "detail-type": [
+    "AWS API Call via CloudTrail"
+  ],
+  "detail": {
+    "eventSource": [
+      "iam.amazonaws.com"
+    ],
+    "eventName": [
+      "CreateUser",
+      "DeleteUser",
+      "CreateRole",
+      "DeleteRole",
+      "AttachUserPolicy",
+      "DetachUserPolicy",
+      "AttachRolePolicy",
+      "DetachRolePolicy",
+      "PutUserPolicy",
+      "PutRolePolicy",
+      "DeleteUserPolicy",
+      "DeleteRolePolicy",
+      "PutUserPermissionsBoundary",
+      "PutRolePermissionsBoundary",
+      "DeleteUserPermissionsBoundary",
+      "DeleteRolePermissionsBoundary",
+      "CreatePolicyVersion",
+      "SetDefaultPolicyVersion",
+      "AttachGroupPolicy",
+      "PutGroupPolicy",
+      "AddUserToGroup",
+      "RemoveUserFromGroup",
+      "UpdateAssumeRolePolicy",
+      "DeactivateMFADevice",
+      "EnableMFADevice",
+      "CreateAccessKey"
+    ]
+  }
+}

@@ -1,0 +1,669 @@
+[
+  {
+    "file": "application/app.js",
+    "source": "/home/hck/secure-encryption/app/app.js",
+    "sha256": "a7b146c2c4e46bc677b1c4d89f5857ea7de9a6ce8872130db64258d13e77e5e7"
+  },
+  {
+    "file": "application/index.html",
+    "source": "/home/hck/secure-encryption/app/index.html",
+    "sha256": "88879f52a426657553e4ec8a8cca2291c46b1987770320cbd618c912685815ba"
+  },
+  {
+    "file": "application/tests.py",
+    "source": "/home/hck/secure-encryption/app/tests.py",
+    "sha256": "96c61e2ebc9dfc1d729c5ebcc55044f9dbcb4317ac8c7ae391a3107555c4dd46"
+  },
+  {
+    "file": "application/requirements.lock",
+    "source": "/home/hck/secure-encryption/app/requirements.lock",
+    "sha256": "f58bc9dc99197283d20d74b3b97637003e5c767e0bd459056fe74d9ae9027339"
+  },
+  {
+    "file": "application/wsgi.py",
+    "source": "/home/hck/secure-encryption/app/wsgi.py",
+    "sha256": "af297c2854e6d0508e60893abb0dff9e27855870539fea522f1478a11c46cbf5"
+  },
+  {
+    "file": "application/aws_ops.py",
+    "source": "/home/hck/secure-encryption/app/aws_ops.py",
+    "sha256": "118da4fc47244f654b2fe2542b682c9425a6d0ef769cdb379759490f8d04619c"
+  },
+  {
+    "file": "application/env.example",
+    "source": "/home/hck/secure-encryption/app/env.example",
+    "sha256": "b50abde92e784ae00fd46be65a8ca8c28075dd11bf94fa4f5730e0ebda68669f"
+  },
+  {
+    "file": "application/requirements.in",
+    "source": "/home/hck/secure-encryption/app/requirements.in",
+    "sha256": "98449812388d126de9268c10f41352f005c709a5c2fb6f09c3e2877e7f91dcda"
+  },
+  {
+    "file": "application/requirements.txt",
+    "source": "/home/hck/secure-encryption/app/requirements.txt",
+    "sha256": "4b838478fac50f282284a607d1adcc8878203956ecf1d79b055c0e87410a1840"
+  },
+  {
+    "file": "application/styles.css",
+    "source": "/home/hck/secure-encryption/app/styles.css",
+    "sha256": "db556a89cd665774c095444daa38eb992f26f908bfc0fdf2be4096fea5dadebb"
+  },
+  {
+    "file": "application/app.py",
+    "source": "/home/hck/secure-encryption/app/app.py",
+    "sha256": "8056eca8b46bd8e5c735c3c1dcb4ccc3712a4807c63c377973d161eb8db7a867"
+  },
+  {
+    "file": "application/Dockerfile",
+    "source": "/home/hck/secure-encryption/app/Dockerfile",
+    "sha256": "089f1fd6a553cc24e00300566a24b823291c9a04379f43f7ffbf67bd5f164203"
+  },
+  {
+    "file": "application/.dockerignore",
+    "source": "/home/hck/secure-encryption/app/.dockerignore",
+    "sha256": "ab3055736699740ccbf7a600763198833756308f2032cf34c81c9e5a4cf708e7"
+  },
+  {
+    "file": "pipeline_dashboard/library_inventory.py",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/library_inventory.py",
+    "sha256": "e6478eedf98e054069ea6b81aedf2079e01a351c45d16f78de2da1326d325223"
+  },
+  {
+    "file": "pipeline_dashboard/index.html",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/index.html",
+    "sha256": "0128f978935798b6c113137c1e59ef8a3fc680c80356775f115b938cade10729"
+  },
+  {
+    "file": "pipeline_dashboard/watch.py",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/watch.py",
+    "sha256": "7b024b2eb0686fb2b1d30e8017832bb3c494023f023a77bd002619eb6b467670"
+  },
+  {
+    "file": "pipeline_dashboard/monitor.css",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/monitor.css",
+    "sha256": "3718721ab1e6488f60bc55232d6f32bec4ca1c9e510b33c3e83f17ae29e9eaf4"
+  },
+  {
+    "file": "pipeline_dashboard/guardrail.js",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/guardrail.js",
+    "sha256": "024999ac81170ceca548464491e8573b31f09684f60aebadd03bb4a41901d1da"
+  },
+  {
+    "file": "pipeline_dashboard/monitor.js",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/monitor.js",
+    "sha256": "62b12e65e744742310d47e728debf5c452358181894717eec0645cf3a88cbc77"
+  },
+  {
+    "file": "pipeline_dashboard/analytics.py",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/analytics.py",
+    "sha256": "e8029f3cdb946a631c9b5aed16b857586f86d52d033a4f1c4fc404918d178dbc"
+  },
+  {
+    "file": "pipeline_dashboard/cloud_view.py",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/cloud_view.py",
+    "sha256": "1376b487c1450d84c2a64ec02a819b20865362b7f1583aaf15a7d12467f32617"
+  },
+  {
+    "file": "pipeline_dashboard/rules.html",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/rules.html",
+    "sha256": "7578fa9aa1dcb511480022576d85ebc2a1d19e0d5c3d40226b0fecd8f451e52d"
+  },
+  {
+    "file": "pipeline_dashboard/topology.css",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/topology.css",
+    "sha256": "015b311e2efd56432b426baf113d846ff608dab1a561b1186ecc990bc00bfe5b"
+  },
+  {
+    "file": "pipeline_dashboard/backend.py",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/backend.py",
+    "sha256": "2d6a49387d84c1de41ce2e76b84549fef1c057670af90b466f719018085dea9e"
+  },
+  {
+    "file": "pipeline_dashboard/rule_export.py",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/rule_export.py",
+    "sha256": "454c4837b78d80de7527bce0decf911ef2ee1eac6d03bf420ab4b37204a3709d"
+  },
+  {
+    "file": "pipeline_dashboard/lab.css",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/lab.css",
+    "sha256": "26a271a43430c10f8792c816dc8554f0f899f3e20995b94754465198e5d04914"
+  },
+  {
+    "file": "pipeline_dashboard/gitleaks_fixture.py",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/gitleaks_fixture.py",
+    "sha256": "9590e4f4549a99a13a292b9cdec8371c06be6b62ae08f77f4f51c04e4117f1a1"
+  },
+  {
+    "file": "pipeline_dashboard/rule_evidence.py",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/rule_evidence.py",
+    "sha256": "6547e2cd0b586dd9ee10ff2c181cb211447bbd431d0a62c042a750fc1b95ff76"
+  },
+  {
+    "file": "pipeline_dashboard/topology_feed.py",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/topology_feed.py",
+    "sha256": "26bbe78df652e83fc6907e2fbfbd5c9b00e3bd6d06877e4232d47ed9ad1ef7df"
+  },
+  {
+    "file": "pipeline_dashboard/registry_trial.py",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/registry_trial.py",
+    "sha256": "2ce1326216924d1fb6401d63a9e8cde8b290e80f42fee0409e44d4d2560c8925"
+  },
+  {
+    "file": "pipeline_dashboard/registry-ui.js",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/registry-ui.js",
+    "sha256": "7999988979ff5d02e5f8467f50f3cfa68329626a00ce32f6ed4611ad84a361d2"
+  },
+  {
+    "file": "pipeline_dashboard/topology.js",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/topology.js",
+    "sha256": "07dad94b7ace69c2b81f1176a12102a4a7e61d09e260198929dd9b418957d077"
+  },
+  {
+    "file": "pipeline_dashboard/guardrail.css",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/guardrail.css",
+    "sha256": "8d7d842e9bddb7d37866e1f336e9e7fd029dc22a837533f0df7d984c11cf0e32"
+  },
+  {
+    "file": "pipeline_dashboard/runtime_probe.py",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/runtime_probe.py",
+    "sha256": "fa11805b620515c0ef9b394a5f500df30891019ce8775099bed32313619ce132"
+  },
+  {
+    "file": "pipeline_dashboard/security.html",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/security.html",
+    "sha256": "c43e69661012b6c7aec1383be76378405e6c67944d884774c956a41906353d98"
+  },
+  {
+    "file": "pipeline_dashboard/rules.js",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/rules.js",
+    "sha256": "308844d2487a53791614face60e7d3d1da48ca9e7fdb8bae5a60dc5aa882e033"
+  },
+  {
+    "file": "pipeline_dashboard/attack_lab.py",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/attack_lab.py",
+    "sha256": "2ec5b2c27a0e3f77dfa481ff49688edaedfddd120dfdc3912547c6107fff20ba"
+  },
+  {
+    "file": "pipeline_dashboard/comparison.py",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/comparison.py",
+    "sha256": "31e02f7df6eab128d0e4a969547860da0838ba5701c68ea5711457293d0ea155"
+  },
+  {
+    "file": "pipeline_dashboard/lab.js",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/lab.js",
+    "sha256": "221949863bea114e97610c6e8affc425f5ba1f6a236076bfcf29b2d593ff57ff"
+  },
+  {
+    "file": "pipeline_dashboard/scanned_release.py",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/scanned_release.py",
+    "sha256": "a06c1c092c2b18e08e80b8d9962b549e5a16a2f8159564100e5a66b548622ba2"
+  },
+  {
+    "file": "pipeline_dashboard/monitor/aws-pipeline-logs.service",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/monitor/aws-pipeline-logs.service",
+    "sha256": "a5f66416af340860bcc74c6382f1450420bc22fee39f96b2171a5324f5fc7488"
+  },
+  {
+    "file": "pipeline_dashboard/monitor/monitor-policy.json",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/monitor/monitor-policy.json",
+    "sha256": "43466718b5999b27062642f13099c81fa93e2b2a7645e18f2403c3817901b315",
+    "sanitized": false
+  },
+  {
+    "file": "pipeline_dashboard/monitor/cloud_view.py",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/monitor/cloud_view.py",
+    "sha256": "1376b487c1450d84c2a64ec02a819b20865362b7f1583aaf15a7d12467f32617"
+  },
+  {
+    "file": "pipeline_dashboard/monitor/aws-read.py",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/monitor/aws-read.py",
+    "sha256": "c07f65012ab75aa2295b92d54739aa44ea6c482199eac5f722d60442c834c9b7"
+  },
+  {
+    "file": "pipeline_dashboard/monitor/monitor-config.json",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/monitor/monitor-config.json",
+    "sha256": "7e1068d688b4053758064373e671f365028acd879471e40f5d43b1b4e6990acc",
+    "sanitized": false
+  },
+  {
+    "file": "pipeline_dashboard/monitor/collector.py",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/monitor/collector.py",
+    "sha256": "9ccfcf9a763570102c3a65c0be2de3706c3a67bfcb3433952b765369c6be7d0b"
+  },
+  {
+    "file": "pipeline_dashboard/guardrail/bucket_audit.py",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/guardrail/bucket_audit.py",
+    "sha256": "d29a351f7b3dd3753e0ba486a826030988af99187848faf766edaf91b8f9be7f"
+  },
+  {
+    "file": "pipeline_dashboard/guardrail/publish.py",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/guardrail/publish.py",
+    "sha256": "f32e0c7e86630abd0be2133d4bcfcaf4474ebc22e3c4391ae63d7f211186e29c"
+  },
+  {
+    "file": "pipeline_dashboard/guardrail/trust.json",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/guardrail/trust.json",
+    "sha256": "160553abfb49b8771ae34b4cb25d280c70a0ae87657f8892cb6d2b7f04281ab3"
+  },
+  {
+    "file": "pipeline_dashboard/guardrail/encryptor_checks.py",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/guardrail/encryptor_checks.py",
+    "sha256": "f883a02734fccbb6e4ba2d6b49e19d806b5c9e396056a744dac02932ebfe9c5b"
+  },
+  {
+    "file": "pipeline_dashboard/guardrail/verify.py",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/guardrail/verify.py",
+    "sha256": "c872312d472ff6abeb218638ef4905834d75bed83c6fc514f6e105758b3ee6dc"
+  },
+  {
+    "file": "pipeline_dashboard/guardrail/collect.sh",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/guardrail/collect.sh",
+    "sha256": "700c58f94045f43bad205f593fc351c836906a0ddffdb76dbf94d3a355a6045c"
+  },
+  {
+    "file": "pipeline_dashboard/guardrail/app_events.py",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/guardrail/app_events.py",
+    "sha256": "27c9a0ffccfc1c4fc73930ed89bb7e8dbf440e563e6d56b183becda936d426fa"
+  },
+  {
+    "file": "pipeline_dashboard/guardrail/data-pattern.json",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/guardrail/data-pattern.json",
+    "sha256": "4527e509dc67f18f588ff9fdd9b475cac9b0ddd58fa3ab9b422b6652526c2ee4"
+  },
+  {
+    "file": "pipeline_dashboard/guardrail/edge.py",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/guardrail/edge.py",
+    "sha256": "4e38b03b3b5a32cf0392e5b4b570ec39d421a978a9a566f5b3a25d54e8d0d782"
+  },
+  {
+    "file": "pipeline_dashboard/guardrail/auditor.py",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/guardrail/auditor.py",
+    "sha256": "a6fe6fdfb793599012d4e23572f6eb71e1f8fdb205c12eee317165e910966831"
+  },
+  {
+    "file": "pipeline_dashboard/guardrail/identify.py",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/guardrail/identify.py",
+    "sha256": "5eb1b6a32fbcdbcb6e2dd465627a67cc6733c34cd56520239cd1a0ad6d3b4411"
+  },
+  {
+    "file": "pipeline_dashboard/guardrail/identity-pattern.json",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/guardrail/identity-pattern.json",
+    "sha256": "3b5cba970a0d347ac8e70e18dd548b69fb9a3c41e28aeb17a7120144960d6910"
+  },
+  {
+    "file": "pipeline_dashboard/guardrail/policy.json",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/guardrail/policy.json",
+    "sha256": "78126d91e0dfcdce4e72f568c8d88131635b345711716dc64a203a3f19eec6a9"
+  },
+  {
+    "file": "pipeline_dashboard/guardrail/notify.py",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/guardrail/notify.py",
+    "sha256": "a467666383e9f2e93d732fcbd762fddaa8be90844f9e56d9e8ab556f93a29df6"
+  },
+  {
+    "file": "pipeline_dashboard/guardrail/console/audit_endpoint.py",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/guardrail/console/audit_endpoint.py",
+    "sha256": "818237010f82a466d09a9990f78202afd4cada9996a3cdc1905c5f9e87532b7a"
+  },
+  {
+    "file": "pipeline_dashboard/guardrail/identity_guardrail/enforcer.py",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/guardrail/identity_guardrail/enforcer.py",
+    "sha256": "45475f54840e4e2a90e03183228ccd367ed935a66fba2d09057a67cbf1466a7a"
+  },
+  {
+    "file": "pipeline_dashboard/guardrail/identity_guardrail/handler.py",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/guardrail/identity_guardrail/handler.py",
+    "sha256": "d1212f3ee2121b67b018deccc073ba83c71165d9160b03aeeccfa2b05bfcc983"
+  },
+  {
+    "file": "pipeline_dashboard/guardrail/data_guardrail/aws_ops.py",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/guardrail/data_guardrail/aws_ops.py",
+    "sha256": "f414dbff044ae3610b97f4490d8728bf4bddf8a7fc714d7c9aeac309dde6a661"
+  },
+  {
+    "file": "pipeline_dashboard/guardrail/data_guardrail/handler.py",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/guardrail/data_guardrail/handler.py",
+    "sha256": "947ad2b4d3d077db54acbd4c9b526d8d1b2e4fb06f0d0256d047f13f98d495e4"
+  },
+  {
+    "file": "pipeline_dashboard/guardrail/common/identity.py",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/guardrail/common/identity.py",
+    "sha256": "d9d4be74a65503d0c4aa06b76d8e818468ea880d570712fcbf9869f1793ebf12"
+  },
+  {
+    "file": "pipeline_dashboard/guardrail/common/notifier.py",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/guardrail/common/notifier.py",
+    "sha256": "4bf7557cdd6ff77badfcf6427b3402790224a5fbf36e738b36a5ad5949db3342"
+  },
+  {
+    "file": "pipeline_dashboard/guardrail/common/auditor.py",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/guardrail/common/auditor.py",
+    "sha256": "3e772653bd4634f3932e009dde488ddb94165dc660d675c9dfb2c51e3a36d812"
+  },
+  {
+    "file": "pipeline_dashboard/stages/03-gate.py",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/stages/03-gate.py",
+    "sha256": "e19444217f80261127254fe3c44b33296a8e42a7caa0dc3305f1e0f41f6eb09f"
+  },
+  {
+    "file": "pipeline_dashboard/stages/01-build.sh",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/stages/01-build.sh",
+    "sha256": "c959ae4814aca6a5ef8d8d3d96913254ac434dc442aef238328136154f9f4c90"
+  },
+  {
+    "file": "pipeline_dashboard/stages/04-ecr.py",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/stages/04-ecr.py",
+    "sha256": "6af249401f8910a031722ff030cada763faf137753eae54cd1d4ef87ebb86f6f"
+  },
+  {
+    "file": "pipeline_dashboard/stages/02-push.sh",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/stages/02-push.sh",
+    "sha256": "a0420781a3a2adb43f454e81b71627efe6878e822eb119119d2db5b3893a389f"
+  },
+  {
+    "file": "pipeline_dashboard/stages/theme.py",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/stages/theme.py",
+    "sha256": "e9b219452622bb844e19b56dd58373c8c96b623b10f8451694d11be0aef9a87e"
+  },
+  {
+    "file": "pipeline_dashboard/stages/05-codepipeline.py",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/stages/05-codepipeline.py",
+    "sha256": "3b876e8adea7b4f76f924c2583aecbea7954db2ba0829a59b234d3d877f6a3ff"
+  },
+  {
+    "file": "pipeline/poll.py",
+    "source": "/opt/harbor-push-trigger/poll.py",
+    "sha256": "954ea8bed7c97bd04e5b4e6366e0d784167ed6b1f714356e31d51cb141199005"
+  },
+  {
+    "file": "pipeline/source-check.py",
+    "source": "/opt/harbor-push-trigger/source-check.py",
+    "sha256": "6e8a5a1fb41bc754c0135179ebc9152a9f670c237f2e27ef9af9b85139b5a7e1"
+  },
+  {
+    "file": "pipeline/cloud-submit.py",
+    "source": "/opt/harbor-push-trigger/cloud-submit.py",
+    "sha256": "de9169126c60d33fc4976555e2231a196877c5bb877be050d1cfce2daf8b6941"
+  },
+  {
+    "file": "pipeline/release_log.py",
+    "source": "/opt/harbor-push-trigger/release_log.py",
+    "sha256": "17a5ebddce76545b797b0acd82c0e76e086be0a52ca4bf2fe501e49f0830f0ae"
+  },
+  {
+    "file": "aws/pipeline-policy.json",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/delivery/aws/pipeline-policy.json",
+    "sha256": "4dd450da192a0fc386b1a8afebd2c7b91614cf8e3863d86e102551910f5d3d06"
+  },
+  {
+    "file": "aws/ec2-trust.json",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/delivery/aws/ec2-trust.json",
+    "sha256": "6982d8db819e8d57b7794161ba5d40c66956c59ed7ad56ab887c2356602ef35e"
+  },
+  {
+    "file": "aws/ec2-ecr-policy.json",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/delivery/aws/ec2-ecr-policy.json",
+    "sha256": "8bd86d43b62bff26a078ff3eff03d121d62104100d426b1f4a007785ee6f0f1b"
+  },
+  {
+    "file": "aws/automation-policy.json",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/delivery/aws/automation-policy.json",
+    "sha256": "536128728ec7fc574568c78488daf48c5fa76c9d69df6ffe7591b02d6754633e"
+  },
+  {
+    "file": "aws/lambda-policy.json",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/delivery/aws/lambda-policy.json",
+    "sha256": "e295d5344cc1d535f969fa062995bbe76de60fdaa496983ddfde35c22a18edae"
+  },
+  {
+    "file": "aws/cloud-config.json",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/delivery/aws/cloud-config.json",
+    "sha256": "f3f9ce1833abd327c9518d352b15ee9a083e8c9be4a7e02b360b20365c86cf35"
+  },
+  {
+    "file": "aws/pipeline.json",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/delivery/aws/pipeline.json",
+    "sha256": "a23e0d06a7e11a047ed91dc572882ffa3041283bbfbf2317799405a6c6857357"
+  },
+  {
+    "file": "aws/lambda-trust.json",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/delivery/aws/lambda-trust.json",
+    "sha256": "a2b9ca4dfb93e24636d2f554a8dc2ddbef40da969c0cf21379f8e6f95d2af0e0"
+  },
+  {
+    "file": "aws/pipeline-trust.json",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/delivery/aws/pipeline-trust.json",
+    "sha256": "492bc0a30999b49f5b71f216d22cd661db3258e23a47305a0b2ae6253bfa1cd1"
+  },
+  {
+    "file": "aws/lambda-deployment/ec2-deploy.sh",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/delivery/aws/lambda-deployment/ec2-deploy.sh",
+    "sha256": "fc98136b0c7ef19951b205426d3371920b0080d87340c7a36f5c22666c45af6f"
+  },
+  {
+    "file": "aws/lambda-deployment/lambda_function.py",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/delivery/aws/lambda-deployment/lambda_function.py",
+    "sha256": "87571cd04e5ce99743529d8265ef4afffbe22c035265848745cc7a4aabe9f563"
+  },
+  {
+    "file": "harbor-gate.py",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/harbor-gate.py",
+    "sha256": "efa8f997c735a40f407bd3fe97f22b5c9482c26faeb37a7c0e2ec26e38bd2c92"
+  },
+  {
+    "file": "local-pipeline.py",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/local-pipeline.py",
+    "sha256": "71a6342c0eca6c9758007586f5cf97a92451ed5c9db2dac20ad50ce92756015a"
+  },
+  {
+    "file": "run_all.sh",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/run_all.sh",
+    "sha256": "0b12db8cf198123133b5dc5d0d52f021e565676ebb448012bd4accab5dd988d5"
+  },
+  {
+    "file": "compose.yaml",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/compose.yaml",
+    "sha256": "2ea080d9cb751c4f5ce5e4cabca56fcdc87ae927787012f33d9cc6b609e33a3e"
+  },
+  {
+    "file": "secure-encryption-checks.yml",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/secure-encryption-checks.yml",
+    "sha256": "03ef8847a2c38f9f2c3a2eaf86dcc5f9cf2199f27ae6724f8e20a73fb55ed981"
+  },
+  {
+    "file": "harbor/configure.py",
+    "source": "/opt/harbor-local/tools/configure.py",
+    "sha256": "ba8124bb9439dc91e2073e6814bbaaf45c006cc20751ea1cb0f269e5d1523320"
+  },
+  {
+    "file": "harbor/gate.py",
+    "source": "/opt/harbor-local/tools/gate.py",
+    "sha256": "efa8f997c735a40f407bd3fe97f22b5c9482c26faeb37a7c0e2ec26e38bd2c92"
+  },
+  {
+    "file": "local-runtime/compose.yaml",
+    "source": "/opt/secure-encryption/compose.yaml",
+    "sha256": "2ea080d9cb751c4f5ce5e4cabca56fcdc87ae927787012f33d9cc6b609e33a3e"
+  },
+  {
+    "file": "local-runtime/ui-preview/nginx.conf",
+    "source": "/opt/secure-encryption/ui-preview/nginx.conf",
+    "sha256": "a691e7bcf16d6306100cf571df9324b26f448a036bc085b4ea3cbb10e2560ad9"
+  },
+  {
+    "file": "attack-fixture/marker.c",
+    "source": "/var/lib/secure-encryption-comparison/marker.c",
+    "sha256": "ce75f3d65dc08feefbf9b02b027f10c3d9d7a224f1d90d7336de20aabc044c34"
+  },
+  {
+    "file": "attack-fixture/Dockerfile",
+    "source": "/var/lib/secure-encryption-comparison/Dockerfile",
+    "sha256": "81b39d04fecaa5d536beaccbe1650cf407f0dc0ac79a9de8cc8d578799d792bf"
+  },
+  {
+    "file": "attack-fixture/METADATA",
+    "source": "/var/lib/secure-encryption-comparison/METADATA",
+    "sha256": "cf3fe189e4b6ed6f70e5c69f32925ec7914c8caf8f33a8fbfa8e14b8115a60be"
+  },
+  {
+    "file": "systemd/aws-pipeline-logs.service",
+    "source": "/etc/systemd/system/aws-pipeline-logs.service",
+    "sha256": "a5f66416af340860bcc74c6382f1450420bc22fee39f96b2171a5324f5fc7488"
+  },
+  {
+    "file": "systemd/secure-encryption-guardrail.timer",
+    "source": "/etc/systemd/system/secure-encryption-guardrail.timer",
+    "sha256": "7806b532c003e4cc844e6d3caa49beaffa450c1745afe1445e6f25052ce028ac"
+  },
+  {
+    "file": "systemd/secure-encryption-rule-export.service",
+    "source": "/etc/systemd/system/secure-encryption-rule-export.service",
+    "sha256": "508e28deea23c01b8f87899db28a357571f43a1b0df5f52e8f0ef58044c307b5"
+  },
+  {
+    "file": "systemd/harbor-push-trigger.service",
+    "source": "/etc/systemd/system/harbor-push-trigger.service",
+    "sha256": "d18cdc205e7d631361089fbe8b40b640d126e8cc4e8809dd205f754443217e5a"
+  },
+  {
+    "file": "systemd/secure-encryption-rule-export.timer",
+    "source": "/etc/systemd/system/secure-encryption-rule-export.timer",
+    "sha256": "407c97f6fdd42bced1e75c10ab8e2aaca09cb0cd85be9176f6b4e404cf717edd"
+  },
+  {
+    "file": "systemd/harbor-push-trigger.timer",
+    "source": "/etc/systemd/system/harbor-push-trigger.timer",
+    "sha256": "05726519e1276197439babdc948a782b140578561eaa0be3f6292581869a3f55"
+  },
+  {
+    "file": "systemd/secure-encryption-guardrail.service",
+    "source": "/etc/systemd/system/secure-encryption-guardrail.service",
+    "sha256": "2304b8624b427370ed7d415ab41d67f7cb3749df11b1dfd9855985f79439879a"
+  },
+  {
+    "file": "attack-fixture/ec2_proof.py",
+    "source": "/home/hck/.ecr-lab-setup/ec2_proof.py",
+    "sha256": "982280b07d90743468b436da58eab6a2005d0cb2f0ee9f3d8d85b28fec92e163"
+  },
+  {
+    "file": "harbor/installation/docker-compose.yml",
+    "source": "/opt/harbor-local/harbor/docker-compose.yml",
+    "sha256": "345bc72e253105b3acaab4aa0d42589e4bce0233e7de46f9ffca8162fb43c88b",
+    "sanitized": false
+  },
+  {
+    "file": "harbor/installation/harbor.yml",
+    "source": "/opt/harbor-local/harbor/harbor.yml",
+    "sha256": "af50c2b130d87ff976dae6c25e0b84db8ae7db750155c2a34296dbe95f895f6a",
+    "sanitized": true
+  },
+  {
+    "file": "harbor/installation/install.sh",
+    "source": "/opt/harbor-local/harbor/install.sh",
+    "sha256": "e9cb425aa63b9c3d8e60ac2398222d8b055d4984b6f249cf3420bd00e50e8110",
+    "sanitized": false
+  },
+  {
+    "file": "harbor/installation/prepare",
+    "source": "/opt/harbor-local/harbor/prepare",
+    "sha256": "4a76352f8ee6742aa96af5d96049d5677957854ad7256c4cf03c72e8d8d94e4e",
+    "sanitized": false
+  },
+  {
+    "file": "harbor/installation/common.sh",
+    "source": "/opt/harbor-local/harbor/common.sh",
+    "sha256": "bdfca94e8fc03f804c5064502cc39662cac793af0615afcb57cb924c00d11517",
+    "sanitized": false
+  },
+  {
+    "file": "harbor/installation/harbor.yml.tmpl",
+    "source": "/opt/harbor-local/harbor/harbor.yml.tmpl",
+    "sha256": "0d3a9098005b202c28e5618c0082de271c0e4f726c27b6c475fc45e2a07c560a",
+    "sanitized": false
+  },
+  {
+    "file": "harbor/generated-config/nginx/nginx.conf",
+    "source": "/opt/harbor-local/harbor/common/config/nginx/nginx.conf",
+    "sha256": "e3b3ab56f16c5d1580def14a76fabd187972e22052960f64f4367cc079cbda0d",
+    "sanitized": false
+  },
+  {
+    "file": "harbor/generated-config/core/app.conf",
+    "source": "/opt/harbor-local/harbor/common/config/core/app.conf",
+    "sha256": "350281d22475e799142b51cd181b900753ba5e901d6401fbfea8dc2075b9665f",
+    "sanitized": false
+  },
+  {
+    "file": "harbor/generated-config/jobservice/config.yml",
+    "source": "/opt/harbor-local/harbor/common/config/jobservice/config.yml",
+    "sha256": "c8171bf92e469c9a770b00e90028e40bbd911f2fbacd9df72248ccb293ce13aa",
+    "sanitized": true
+  },
+  {
+    "file": "harbor/generated-config/portal/nginx.conf",
+    "source": "/opt/harbor-local/harbor/common/config/portal/nginx.conf",
+    "sha256": "019bce41494df69011b0a561c4c5e1bb7021682305babd68afd26f330c182515",
+    "sanitized": false
+  },
+  {
+    "file": "harbor/generated-config/log/logrotate.conf",
+    "source": "/opt/harbor-local/harbor/common/config/log/logrotate.conf",
+    "sha256": "15111398003abe4dae067468536eef357a640055eb98c992fa5ab61d48558ccb",
+    "sanitized": false
+  },
+  {
+    "file": "harbor/generated-config/log/rsyslog_docker.conf",
+    "source": "/opt/harbor-local/harbor/common/config/log/rsyslog_docker.conf",
+    "sha256": "31fdf0ade2706912fb965846147a4f11bfee52b36f41dc2d85849c0fb0d79ebf",
+    "sanitized": false
+  },
+  {
+    "file": "harbor/generated-config/registry/config.yml",
+    "source": "/opt/harbor-local/harbor/common/config/registry/config.yml",
+    "sha256": "67d1de6d9b00c892b830ee7018b81b767e377a2edd1331de3601389809680e8e",
+    "sanitized": true
+  },
+  {
+    "file": "harbor/generated-config/registryctl/config.yml",
+    "source": "/opt/harbor-local/harbor/common/config/registryctl/config.yml",
+    "sha256": "a12a0dde44a3bbbc920fb13021fdb5b2b0c988321961dbd78bb8fe9177139d40",
+    "sanitized": true
+  },
+  {
+    "file": "pipeline/install.sh",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/push-trigger/install.sh",
+    "sha256": "290c1472b428ff071e64cf473f17ca1663b96cd7a55c0c10d9def3704cc57b67",
+    "sanitized": false
+  },
+  {
+    "file": "pipeline/harbor-login.sh",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/push-trigger/harbor-login.sh",
+    "sha256": "03f579fc4ff5f0d8c31c7bc6c48768cfd39d7647d1fb4627a82503bae4fc8d43",
+    "sanitized": false
+  },
+  {
+    "file": "pipeline/verify.py",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/push-trigger/verify.py",
+    "sha256": "3953d8e2f56b6e4da6bbe3c2631fa8e661f7f5430ebca634bed0258d32948300",
+    "sanitized": false
+  },
+  {
+    "file": "monitoring/installed-config.json",
+    "source": "/etc/aws-pipeline-monitor.json",
+    "sha256": "fab2b0531dc8a92f137becd4f4ac595a1b99d30f85ae3c3cb05cf98e00962365",
+    "sanitized": true
+  },
+  {
+    "file": "commands/01-build.sh",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/stages/01-build.sh",
+    "sha256": "c959ae4814aca6a5ef8d8d3d96913254ac434dc442aef238328136154f9f4c90",
+    "sanitized": false
+  },
+  {
+    "file": "commands/02-push.sh",
+    "source": "/home/hck/Secure-Encryption-DevSecOps/pipeline_dashboard/stages/02-push.sh",
+    "sha256": "a0420781a3a2adb43f454e81b71627efe6878e822eb119119d2db5b3893a389f",
+    "sanitized": false
+  }
+]

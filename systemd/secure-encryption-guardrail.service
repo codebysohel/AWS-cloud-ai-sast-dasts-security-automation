@@ -1,0 +1,13 @@
+[Unit]
+Description=Read IAM and S3 guardrail evidence from Ubuntu
+After=network-online.target
+[Service]
+Type=oneshot
+ExecStart=/usr/local/lib/secure-encryption-guardrail/collect.sh
+Environment=AWS_DEFAULT_REGION=ap-south-1 AWS_EC2_METADATA_DISABLED=true PYTHONDONTWRITEBYTECODE=1
+UMask=0077
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+NoNewPrivileges=yes
+ReadWritePaths=/var/lib/secure-encryption-guardrail

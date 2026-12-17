@@ -1,0 +1,26 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Effect": "Allow",
+      "Action": [
+        "logs:FilterLogEvents",
+        "logs:DescribeLogStreams"
+      ],
+      "Resource": "arn:aws:logs:ap-south-1:778655339612:log-group:/aws/lambda/secure-encryption-deploy:*"
+    },
+    {
+      "Effect": "Allow",
+      "Action": "logs:PutLogEvents",
+      "Resource": "arn:aws:logs:ap-south-1:778655339612:log-group:/aws/lambda/secure-encryption-deploy:log-stream:harbor-release"
+    },
+    {
+      "Effect": "Allow",
+      "Action": [
+        "freetier:GetAccountPlanState",
+        "freetier:GetFreeTierUsage"
+      ],
+      "Resource": "*"
+    }
+  ]
+}

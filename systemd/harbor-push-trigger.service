@@ -1,0 +1,11 @@
+[Unit]
+Description=Gate new Secure Encryption staging image pushes
+After=network-online.target docker.service harbor-local.service
+Wants=network-online.target
+Requires=docker.service harbor-local.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /opt/harbor-push-trigger/poll.py
+UMask=0077
+TimeoutStartSec=600

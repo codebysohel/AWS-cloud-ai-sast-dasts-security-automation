@@ -1,0 +1,62 @@
+{
+  "pipeline": {
+    "name": "secure-encryption-deploy",
+    "roleArn": "arn:aws:iam::778655339612:role/SecureEncryptionCodePipelineRole",
+    "artifactStore": {
+      "type": "S3",
+      "location": "secure-encryption-artifacts-778655339612-ap-south-1"
+    },
+    "stages": [
+      {
+        "name": "ApprovedSource",
+        "actions": [
+          {
+            "name": "ApprovedArtifact",
+            "actionTypeId": {
+              "category": "Source",
+              "owner": "AWS",
+              "provider": "S3",
+              "version": "1"
+            },
+            "configuration": {
+              "S3Bucket": "secure-encryption-artifacts-778655339612-ap-south-1",
+              "S3ObjectKey": "approved/approved.zip",
+              "PollForSourceChanges": "false"
+            },
+            "outputArtifacts": [
+              {
+                "name": "ApprovedImage"
+              }
+            ],
+            "runOrder": 1
+          }
+        ]
+      },
+      {
+        "name": "DeployAndVerify",
+        "actions": [
+          {
+            "name": "DeployViaSSM",
+            "actionTypeId": {
+              "category": "Invoke",
+              "owner": "AWS",
+              "provider": "Lambda",
+              "version": "1"
+            },
+            "configuration": {
+              "FunctionName": "secure-encryption-deploy"
+            },
+            "inputArtifacts": [
+              {
+                "name": "ApprovedImage"
+              }
+            ],
+            "outputArtifacts": [],
+            "runOrder": 1
+          }
+        ]
+      }
+    ],
+    "version": 1
+  }
+}

@@ -1,0 +1,24 @@
+services:
+  app:
+    image: ${APPROVED_IMAGE:?Run the pipeline to select an approved release digest}
+    container_name: secure-encryption-app
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8080:8000"
+    read_only: true
+    tmpfs:
+      - /tmp:rw,nosuid,noexec,size=64m,mode=1777
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 128
+    mem_limit: 512m
+    cpus: 2
+    environment:
+      AWS_EC2_METADATA_DISABLED: "true"
+    logging:
+      driver: json-file
+      options:
+        max-size: "5m"
+        max-file: "3"

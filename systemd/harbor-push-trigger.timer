@@ -1,0 +1,10 @@
+[Unit]
+Description=Check Harbor for newly pushed Secure Encryption images
+
+[Timer]
+OnBootSec=30s
+OnUnitInactiveSec=15s
+Unit=harbor-push-trigger.service
+
+[Install]
+WantedBy=timers.target

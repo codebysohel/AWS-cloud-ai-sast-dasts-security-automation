@@ -1,0 +1,23 @@
+Local S3 Encryptor preview
+Open http://localhost:8091 on Windows while the SSH forward is running.
+Ubuntu preview http://127.0.0.1:8091.
+Existing API and container http://127.0.0.1:8080.
+Pipeline dashboard http://localhost:8082.
+The preview serves the application frontend source and proxies /api/ to the existing running container.
+Dashboard color buttons write application/styles.css on the installed source path. The preview refreshes its accent automatically.
+Source changes appear in production only after the deployment pipeline is run.
+
+Folder contents
+application contains the current maintained S3 Encryptor source.
+pipeline_dashboard contains the dashboard, attack_lab.py, runtime_probe.py, registry_trial.py, comparison.py, scanned_release.py, guardrail modules and monitoring code.
+pipeline contains the installed Harbor watcher and cloud submission scripts.
+aws contains CodePipeline, Lambda and EC2 deployment configuration.
+attack-fixture contains the harmless inventory rollback marker source.
+systemd contains installed timers and services.
+local-runtime contains the existing application compose file and preview proxy configuration.
+
+SOURCE_MANIFEST.json maps packaged files to the actual Ubuntu paths and SHA256 values.
+The live installation retains its original absolute paths. This folder is a source snapshot, and relocation requires updating configuration paths.
+Credentials, private keys, virtual environments, database archives and registry authentication files are excluded.
+Python application backend files were not edited during this UI task.
+The local browser checks exercised validation and layout without applying AWS bucket changes.

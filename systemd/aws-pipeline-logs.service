@@ -1,0 +1,23 @@
+[Unit]
+Description=Archive the Secure Encryption pipeline's CloudWatch logs on Ubuntu
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/opt/harbor-push-trigger/aws-venv/bin/python /usr/local/lib/aws-pipeline-monitor/collector.py
+Restart=on-failure
+RestartSec=15
+LogsDirectory=aws-pipeline
+LogsDirectoryMode=0700
+UMask=0077
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+
+[Install]
+WantedBy=multi-user.target
